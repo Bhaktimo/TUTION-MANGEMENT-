@@ -1,0 +1,159 @@
+﻿node.exe : 
+node:internal/modules/cjs/loader:1459
+At line:1 char:11
++ $output = & node ./node_modules/react-sc
+ripts/scripts/start.js 2>&1;  ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecifie 
+   d: (node:internal/modules/cjs/loader:  
+  1459:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComma 
+   ndError
+ 
+  throw err;
+  ^
+
+Error: Cannot find module 
+'es-abstract/2024/ToString'
+Require stack:
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.trim\im
+plementation.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.trim\in
+dex.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\node_modules\es-abstract\2024\StringToNu
+mber.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\node_modules\es-abstract\2024\ToNumber.j
+s
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\node_modules\es-abstract\2024\ToIntegerO
+rInfinity.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\node_modules\es-abstract\2024\ToLength.j
+s
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\node_modules\es-abstract\2024\CreateRegE
+xpStringIterator.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\regexp-matchall.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\polyfill-regexp-matchall.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\implementation.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\string.prototype.matchal
+l\index.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\@surma\rollup-plugin-off
+-main-thread\index.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\workbox-build\build\lib\
+bundle.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\workbox-webpack-plugin\b
+uild\generate-sw.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\workbox-webpack-plugin\b
+uild\index.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\react-scripts\config\web
+pack.config.js
+- C:\Users\Rhia\Desktop\tuition-final\fron
+tend\node_modules\react-scripts\scripts\st
+art.js
+    at Module._resolveFilename 
+(node:internal/modules/cjs/loader:1456:15)
+    at defaultResolveImpl 
+(node:internal/modules/cjs/loader:1066:19)
+    at resolveForCJSWithHooks 
+(node:internal/modules/cjs/loader:1071:22)
+    at Module._load 
+(node:internal/modules/cjs/loader:1242:25)
+    at wrapModuleLoad 
+(node:internal/modules/cjs/loader:255:19)
+    at Module.require 
+(node:internal/modules/cjs/loader:1556:12)
+    at require 
+(node:internal/modules/helpers:152:16)
+    at Object.<anonymous> (C:\Users\Rhia\D
+esktop\tuition-final\frontend\node_modules
+\string.prototype.trim\implementation.js:4
+:16)
+    at Module._compile 
+(node:internal/modules/cjs/loader:1812:14)
+    at Object..js (node:internal/modules/c
+js/loader:1943:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.trim\\implementation.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.trim\\index.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\node_modules\\es-abstract\\20
+24\\StringToNumber.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\node_modules\\es-abstract\\20
+24\\ToNumber.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\node_modules\\es-abstract\\20
+24\\ToIntegerOrInfinity.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\node_modules\\es-abstract\\20
+24\\ToLength.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\node_modules\\es-abstract\\20
+24\\CreateRegExpStringIterator.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\regexp-matchall.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\polyfill-regexp-matchall.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\implementation.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\string.prototy
+pe.matchall\\index.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\@surma\\rollup
+-plugin-off-main-thread\\index.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\workbox-build\
+\build\\lib\\bundle.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\workbox-webpac
+k-plugin\\build\\generate-sw.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\workbox-webpac
+k-plugin\\build\\index.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\react-scripts\
+\config\\webpack.config.js',
+    'C:\\Users\\Rhia\\Desktop\\tuition-fin
+al\\frontend\\node_modules\\react-scripts\
+\scripts\\start.js'
+  ]
+}
+
+Node.js v24.14.0
